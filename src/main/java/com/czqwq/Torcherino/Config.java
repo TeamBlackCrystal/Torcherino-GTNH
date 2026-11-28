@@ -74,6 +74,12 @@ public class Config {
      */
     public static boolean enableForestryAcceleration = true;
 
+    /**
+     * Enable/disable acceleration of AE2 processing machines (Inscriber, Advanced Inscriber,
+     * Crystal Growth Chamber, Molecular Assembler).
+     */
+    public static boolean enableAE2Acceleration = true;
+
     // ========== Decelerate Torcherino ==========
     /**
      * Enable/disable the decelerate torcherino feature entirely
@@ -222,6 +228,13 @@ public class Config {
             "Compatibility",
             enableForestryAcceleration,
             "Enable ForestryMC alveary acceleration support via mixins.");
+
+        enableAE2Acceleration = configuration.getBoolean(
+            "enableAE2Acceleration",
+            "Compatibility",
+            enableAE2Acceleration,
+            "Enable AE2 processing machine acceleration (Inscriber, Advanced Inscriber, "
+                + "Crystal Growth Chamber, Molecular Assembler) via mixins.");
 
         // ---- Decelerate Torcherino ----
         enableDecelerateTorcherino = configuration.getBoolean(

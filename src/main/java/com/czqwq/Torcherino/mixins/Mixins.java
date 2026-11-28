@@ -1,5 +1,6 @@
 package com.czqwq.Torcherino.mixins;
 
+import static com.czqwq.Torcherino.Config.enableAE2Acceleration;
 import static com.czqwq.Torcherino.Config.enableAccelerateGregTechMachine;
 import static com.czqwq.Torcherino.Config.enableCropsNHAcceleration;
 import static com.czqwq.Torcherino.Config.enableFlashTorcherino;
@@ -70,6 +71,12 @@ public enum Mixins {
         .setPhase(Phase.LATE)
         .addTargetMod(TargetMod.ForestryMC)
         .addCondition(enableForestryAcceleration)),
+    AE2_Accelerations(MixinClass.newMixinClass("Modify_AE2_Machine_Acceleration")
+        .setClass("AE2MachineAcceleration_Mixin")
+        .setPackagePath(PackagePath.AE2)
+        .setPhase(Phase.LATE)
+        .addTargetMod(TargetMod.AE2)
+        .addCondition(enableAE2Acceleration)),
 
     GregTech_WirelessGTDataStick(MixinClass.newMixinClass("Add_GT_LeftClick_DataStick")
         .setClass("GTMachineLeftClickDataStick_Mixin")
@@ -134,6 +141,7 @@ public enum Mixins {
         EnderIO,
         CropsNH,
         ForestryMC,
+        AE2,
         OmniOcular;
 
         private final String path;

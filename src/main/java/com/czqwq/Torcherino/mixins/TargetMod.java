@@ -9,6 +9,7 @@ public enum TargetMod {
     EnderIO("EnderIO", "EnderIO"),
     CropsNH("CropsNH", "cropsnh"),
     ForestryMC("ForestryMC", "Forestry"),
+    AE2("AppliedEnergistics2", "appliedenergistics2"),
     OmniOcular("OmniOcularUnofficial", "OmniOcularUnofficial");
 
     private final String modId;
